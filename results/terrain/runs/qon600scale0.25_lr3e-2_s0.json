@@ -1,0 +1,19 @@
+{
+ "run": "qon600scale0.25_lr3e-2_s0",
+ "learning_rate": 0.03,
+ "seed": 0,
+ "settings": {
+  "steps": 15000,
+  "batch": 2048,
+  "kind": "qon",
+  "branch_layers": 40,
+  "trunk_layers": 20,
+  "scale": 0.25
+ },
+ "parameters": 1801,
+ "minutes": 37.82,
+ "runs_in_batch": 1,
+ "validation_rmse": 3.2754974365234375,
+ "test_rmse": 3.3664610385894775,
+ "test_median_error": 1.8496346473693848
+}

@@ -1,0 +1,74 @@
+[
+ {
+  "name": "pilot_no_pulse_pairs",
+  "processor": "ibm_boston",
+  "date": "2026-12-27",
+  "run": "tfq240_lr1e-2_s0",
+  "pulse_pairs": false,
+  "links": 20,
+  "twirls": 40,
+  "runs_per_twirl": 100,
+  "expected_seconds": 24.672,
+  "charged_seconds": 28.0
+ },
+ {
+  "name": "pilot",
+  "processor": "ibm_boston",
+  "date": "2026-12-27",
+  "run": "tfq240_lr1e-2_s0",
+  "pulse_pairs": true,
+  "links": 20,
+  "twirls": 40,
+  "runs_per_twirl": 100,
+  "expected_seconds": 24.672,
+  "charged_seconds": 28.0
+ },
+ {
+  "name": "main_1",
+  "processor": "ibm_boston",
+  "date": "2026-12-27",
+  "run": "tfq240_lr1e-2_s0",
+  "pulse_pairs": true,
+  "links": 171,
+  "twirls": 20,
+  "runs_per_twirl": 200,
+  "expected_seconds": 205.8956,
+  "charged_seconds": 209.0
+ },
+ {
+  "name": "main_2",
+  "processor": "ibm_boston",
+  "date": "2026-12-27",
+  "run": "tfq240_lr1e-2_s0",
+  "pulse_pairs": true,
+  "links": 171,
+  "twirls": 20,
+  "runs_per_twirl": 200,
+  "expected_seconds": 205.8956,
+  "charged_seconds": 209.0
+ },
+ {
+  "name": "main_3",
+  "processor": "ibm_boston",
+  "date": "2026-12-27",
+  "run": "tfq240_lr1e-2_s0",
+  "pulse_pairs": true,
+  "links": 169,
+  "twirls": 20,
+  "runs_per_twirl": 200,
+  "expected_seconds": 203.5284,
+  "charged_seconds": 207.0
+ },
+ {
+  "name": "main_4",
+  "processor": "ibm_boston",
+  "date": "2026-12-27",
+  "run": "tfq240_lr1e-2_s0",
+  "pulse_pairs": true,
+  "links": 169,
+  "twirls": 20,
+  "runs_per_twirl": 200,
+  "expected_seconds": 203.5284,
+  "charged_seconds": 207.0
+ }
+]

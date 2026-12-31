@@ -1,0 +1,16 @@
+{
+ "run": "qdon24_lr1e-2_s1",
+ "learning_rate": 0.01,
+ "seed": 1,
+ "settings": {
+  "steps": 15000,
+  "batch": 2048,
+  "kind": "qdon",
+  "width": 24
+ },
+ "parameters": 2209,
+ "minutes": 0.49,
+ "validation_rmse": 3.4054746627807617,
+ "test_rmse": 3.488964080810547,
+ "test_median_error": 1.9100770950317383
+}

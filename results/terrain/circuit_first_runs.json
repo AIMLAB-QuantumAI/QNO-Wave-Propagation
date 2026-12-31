@@ -1,0 +1,52 @@
+[
+ {
+  "learning_rate": 0.01,
+  "scale": 0.3,
+  "branch_layers": 40,
+  "trunk_layers": 20,
+  "steps": 12000,
+  "batch": 256,
+  "seed": 0,
+  "validation_rmse": 3.0018067359924316
+ },
+ {
+  "learning_rate": 0.01,
+  "scale": 1.0,
+  "branch_layers": 40,
+  "trunk_layers": 20,
+  "steps": 12000,
+  "batch": 256,
+  "seed": 0,
+  "validation_rmse": 2.985666275024414
+ },
+ {
+  "learning_rate": 0.003,
+  "scale": 1.0,
+  "branch_layers": 40,
+  "trunk_layers": 20,
+  "steps": 12000,
+  "batch": 256,
+  "seed": 0,
+  "validation_rmse": 3.018612861633301
+ },
+ {
+  "learning_rate": 0.01,
+  "scale": 1.0,
+  "branch_layers": 50,
+  "trunk_layers": 10,
+  "steps": 12000,
+  "batch": 256,
+  "seed": 0,
+  "validation_rmse": 2.991415023803711
+ },
+ {
+  "learning_rate": 0.03,
+  "scale": 1.0,
+  "branch_layers": 40,
+  "trunk_layers": 20,
+  "steps": 12000,
+  "batch": 256,
+  "seed": 0,
+  "validation_rmse": 3.0320987701416016
+ }
+]

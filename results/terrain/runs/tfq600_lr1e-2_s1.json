@@ -1,0 +1,19 @@
+{
+ "run": "tfq600_lr1e-2_s1",
+ "learning_rate": 0.01,
+ "seed": 1,
+ "settings": {
+  "steps": 15000,
+  "batch": 2048,
+  "kind": "tfq",
+  "branch_layers": 40,
+  "trunk_layers": 20,
+  "scale": 1.0
+ },
+ "parameters": 2401,
+ "minutes": 8.27,
+ "runs_in_batch": 3,
+ "validation_rmse": 2.9043385982513428,
+ "test_rmse": 3.0278916358947754,
+ "test_median_error": 1.5329198837280273
+}

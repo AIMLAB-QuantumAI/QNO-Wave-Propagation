@@ -1,0 +1,16 @@
+{
+ "run": "don20_lr3e-3_s0",
+ "learning_rate": 0.003,
+ "seed": 0,
+ "settings": {
+  "steps": 15000,
+  "batch": 2048,
+  "kind": "don",
+  "width": 20
+ },
+ "parameters": 2121,
+ "minutes": 0.3,
+ "validation_rmse": 2.972214698791504,
+ "test_rmse": 2.9732651710510254,
+ "test_median_error": 1.5801979303359985
+}

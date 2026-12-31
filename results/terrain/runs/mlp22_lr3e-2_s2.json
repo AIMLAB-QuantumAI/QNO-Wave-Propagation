@@ -1,0 +1,16 @@
+{
+ "run": "mlp22_lr3e-2_s2",
+ "learning_rate": 0.03,
+ "seed": 2,
+ "settings": {
+  "steps": 15000,
+  "batch": 2048,
+  "kind": "mlp",
+  "width": 22
+ },
+ "parameters": 991,
+ "minutes": 0.17,
+ "validation_rmse": 2.6280789375305176,
+ "test_rmse": 2.6287765502929688,
+ "test_median_error": 1.2797956466674805
+}

@@ -1,0 +1,19 @@
+{
+ "run": "tfq240_lr1e-2_s1",
+ "learning_rate": 0.01,
+ "seed": 1,
+ "settings": {
+  "steps": 15000,
+  "batch": 2048,
+  "kind": "tfq",
+  "branch_layers": 16,
+  "trunk_layers": 8,
+  "scale": 1.0
+ },
+ "parameters": 961,
+ "minutes": 5.74,
+ "runs_in_batch": 3,
+ "validation_rmse": 3.115635395050049,
+ "test_rmse": 3.1440701484680176,
+ "test_median_error": 1.6723661422729492
+}

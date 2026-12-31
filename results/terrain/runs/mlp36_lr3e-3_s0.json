@@ -1,0 +1,16 @@
+{
+ "run": "mlp36_lr3e-3_s0",
+ "learning_rate": 0.003,
+ "seed": 0,
+ "settings": {
+  "steps": 15000,
+  "batch": 2048,
+  "kind": "mlp",
+  "width": 36
+ },
+ "parameters": 2125,
+ "minutes": 0.2,
+ "validation_rmse": 2.8982255458831787,
+ "test_rmse": 2.8707828521728516,
+ "test_median_error": 1.4881408214569092
+}

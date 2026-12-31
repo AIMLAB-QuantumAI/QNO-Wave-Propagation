@@ -1,0 +1,16 @@
+{
+ "run": "mlp36_lr1e-1_s0",
+ "learning_rate": 0.1,
+ "seed": 0,
+ "settings": {
+  "steps": 15000,
+  "batch": 2048,
+  "kind": "mlp",
+  "width": 36
+ },
+ "parameters": 2125,
+ "minutes": 0.21,
+ "validation_rmse": 2.815981388092041,
+ "test_rmse": 2.846919298171997,
+ "test_median_error": 1.4363813400268555
+}

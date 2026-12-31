@@ -1,0 +1,16 @@
+{
+ "run": "don20_lr1e-1_s0",
+ "learning_rate": 0.1,
+ "seed": 0,
+ "settings": {
+  "steps": 15000,
+  "batch": 2048,
+  "kind": "don",
+  "width": 20
+ },
+ "parameters": 2121,
+ "minutes": 0.31,
+ "validation_rmse": 3.523294687271118,
+ "test_rmse": 3.46779727935791,
+ "test_median_error": 1.6376521587371826
+}
