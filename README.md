@@ -1,5 +1,7 @@
 # QNO wave propagation
 
+Jioh Lee and Joongheon Kim, Korea University
+
 Quantum neural operators (QNOs) for two wave-propagation problems in communications, together with the classical models and formulas they are compared with.
 
 **Coverage over terrain.** Received power at 800 MHz along 15 km of real ground. The data come from a split-step solver of the parabolic equation. Whole-path models return the power at all 1024 receivers, single-link models the power at one receiver. The tests measure the error in dB, the decision whether a receiver is served, and the choice of a base-station site.
