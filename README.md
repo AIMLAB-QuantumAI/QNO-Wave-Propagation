@@ -28,6 +28,8 @@ Apart from the run on `ibm_boston`, the circuits are simulated on a classical co
 Python 3.10, tested on Linux.
 
 ```bash
+git clone https://github.com/AIMLAB-QuantumAI/QNO-Wave-Propagation.git
+cd QNO-Wave-Propagation
 conda env create -f environment.yml
 conda activate qno-wave-propagation
 ```
@@ -69,7 +71,16 @@ python -m qno.evaluation.link_models tfq240
 
 The times are for 12 CPU cores (Ryzen 9 9900X) and an RTX 5070 Ti. `results/` already has all results as JSON files. The scripts overwrite them and the files in `weights/`. Set `QNO_RESULTS`, `QNO_WEIGHTS`, or `QNO_DATA` to use other folders. `QNO_GPU_FRACTION=0.2` limits the GPU memory.
 
-Only the single-link models are in `weights/`. The other ones are too large for the repository and have to be trained first.
+Only the single-link models are in `weights/`. The whole-path and fiber models are attached to the [release](https://github.com/AIMLAB-QuantumAI/QNO-Wave-Propagation/releases/tag/v1.0). To add them, in the root of the repository:
+
+```bash
+curl -LO https://github.com/AIMLAB-QuantumAI/QNO-Wave-Propagation/releases/download/v1.0/weights-terrain.zip    # 102 MB
+curl -LO https://github.com/AIMLAB-QuantumAI/QNO-Wave-Propagation/releases/download/v1.0/weights-fiber.zip      # 245 MB
+unzip weights-terrain.zip
+unzip weights-fiber.zip
+```
+
+With them and the data, `scripts/reproduce_evaluation.sh` runs without training.
 
 Data and most trainings come out the same on the same machine. The U-Net changes by a few hundredths of a dB from run to run. Results with a finite number of runs are random, two tests of one circuit differ by up to 0.05 dB with 1000 runs per link and 0.15 dB with 100 runs.
 

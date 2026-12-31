@@ -14,5 +14,6 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 *.tmp
+/weights-*.zip
 .env
 qiskit-ibm.json
